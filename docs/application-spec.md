@@ -19,6 +19,9 @@ Integration Test Generator は、インテグレーションテストの観点�
 - 状態管理: Zustand
 - 永続化: ブラウザ localStorage
 - SSR: 無効
+- デプロイ先: GitHub Pages
+- `develop` ブランチへの push 時に品質チェックと本番ビルドを行い、成功した場合のみデプロイする
+- GitHub Pages が提供するベースパスをビルド時に適用する
 
 ## 画面構成
 
