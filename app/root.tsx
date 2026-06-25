@@ -1,12 +1,6 @@
-import {
-  Links,
-  Meta,
-  Outlet,
-  Scripts,
-  ScrollRestoration,
-} from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration } from 'react-router'
 
-import "./styles.css";
+import './styles.css'
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -23,7 +17,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Scripts />
       </body>
     </html>
-  );
+  )
 }
 
 export function HydrateFallback() {
@@ -32,9 +26,9 @@ export function HydrateFallback() {
       <p className="eyebrow">Integration Test Generator</p>
       <h1>Loading...</h1>
     </main>
-  );
+  )
 }
 
 export default function App() {
-  return <Outlet />;
+  return <Outlet />
 }

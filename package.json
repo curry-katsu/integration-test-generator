@@ -5,24 +5,47 @@
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "start": "vite preview --outDir build/client",
-    "typecheck": "react-router typegen && tsc"
+    "test": "vitest",
+    "test:run": "vitest run",
+    "typecheck": "react-router typegen && tsc",
+    "check": "npm run typecheck && npm run lint && npm run test:run && npm run format:check"
   },
   "dependencies": {
     "@react-router/node": "^7.17.0",
     "@react-router/serve": "^7.17.0",
+    "@tailwindcss/vite": "^4.3.1",
     "isbot": "^5.1.32",
+    "lucide-react": "^1.18.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
-    "react-router": "^7.17.0"
+    "react-router": "^7.17.0",
+    "tailwindcss": "^4.3.1",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@react-router/dev": "^7.17.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
+    "eslint": "^10.5.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.8.4",
     "typescript": "^5.9.3",
+    "typescript-eslint": "^8.61.0",
     "vite": "^7.2.7",
-    "vite-tsconfig-paths": "^5.1.4"
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^4.1.8"
   }
 }
